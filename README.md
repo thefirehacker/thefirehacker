@@ -72,6 +72,7 @@ More on my [about page](https://www.bubblspace.com/firehacker).
   <img src="assets/badges/weights-biases-flat.svg" alt="Weights & Biases"/>
   <img src="assets/badges/typescript-flat.svg" alt="TypeScript"/>
   <img src="assets/badges/jupyter-flat.svg" alt="Jupyter"/>
+  <img src="assets/badges/google-colab-flat.svg" alt="Google Colab"/>
 </p>
 
 ---
