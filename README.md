@@ -37,11 +37,10 @@
 
 | Project | What it is |
 |---|---|
-| 🎓 **[First Break AI](https://github.com/thefirehacker/firstbreakai)** | A free, open-to-all cohort for self-learners who want their first break in AI: training, inference and building AI products, in public. → [cohort.bubblnet.com](https://cohort.bubblnet.com) |
+| 🎓 **[First Break AI](https://github.com/thefirehacker/firstbreakai)** | A free, open-to-all cohort for self-learners who want their first break in AI: training, inference and building AI products, in public. |
 | 📓 **[FirstBreakAI-Code](https://github.com/thefirehacker/FirstBreakAI-Code)** | Code notebooks for the First Break AI cohort |
-| ⚡ **[ddp-training](https://github.com/thefirehacker/ddp-training)** | PyTorch DDP and multi-GPU LLM training, from a minimal example to NanoGPT speedruns, Muon and H100 profiling. → [interactive walkthrough](https://bubblnet.com/lab/speedrun) |
+| ⚡ **[ddp-training](https://github.com/thefirehacker/ddp-training)** | PyTorch DDP and multi-GPU LLM training, from a minimal example to NanoGPT speedruns, Muon and H100 profiling. |
 | 💻 **[QWEN3-RunLocally](https://github.com/thefirehacker/QWEN3-RunLocally)** | Run Qwen3 0.6B and Qwen3.5 0.8B locally |
-| 🧪 **[FBA Labs](https://bubblnet.com/)** | Hands-on labs for learning how LLMs are trained and served |
 
 ---
 
