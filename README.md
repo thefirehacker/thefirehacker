@@ -6,12 +6,12 @@
 </p>
 
 <p align="center">
-  <a href="https://www.bubblspace.com/"><img src="https://img.shields.io/badge/BubblSpace-Hero_Project-FF6347?style=for-the-badge" alt="BubblSpace"/></a>
-  <a href="https://huggingface.co/TheFireHacker"><img src="https://img.shields.io/badge/Hugging_Face-TheFireHacker-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
-  <a href="https://x.com/thefirehacker"><img src="https://img.shields.io/badge/X-@thefirehacker-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-  <a href="https://www.linkedin.com/in/thefirehacker/"><img src="https://img.shields.io/badge/LinkedIn-thefirehacker-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.youtube.com/@TheFireHacker"><img src="https://img.shields.io/badge/YouTube-@TheFireHacker-B42318?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-  <a href="https://www.bubblspace.com/firehacker/blog"><img src="https://img.shields.io/badge/Blog-Read-1F2937?style=for-the-badge&logo=rss&logoColor=white" alt="Blog"/></a>
+  <a href="https://www.bubblspace.com/"><img src="assets/badges/bubblspace-big.svg" alt="BubblSpace"/></a>
+  <a href="https://huggingface.co/TheFireHacker"><img src="assets/badges/hugging-face-big.svg" alt="Hugging Face"/></a>
+  <a href="https://x.com/thefirehacker"><img src="assets/badges/x-big.svg" alt="X"/></a>
+  <a href="https://www.linkedin.com/in/thefirehacker/"><img src="assets/badges/linkedin-big.svg" alt="LinkedIn"/></a>
+  <a href="https://www.youtube.com/@TheFireHacker"><img src="assets/badges/youtube-big.svg" alt="YouTube"/></a>
+  <a href="https://www.bubblspace.com/firehacker/blog"><img src="assets/badges/blog-big.svg" alt="Blog"/></a>
 </p>
 
 ---
@@ -65,13 +65,13 @@ More on my [about page](https://www.bubblspace.com/firehacker).
 ## 🛠️ Tools I use
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA"/>
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-  <img src="https://img.shields.io/badge/Weights_&_Biases-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black" alt="Weights & Biases"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
+  <img src="assets/badges/python-flat.svg" alt="Python"/>
+  <img src="assets/badges/pytorch-flat.svg" alt="PyTorch"/>
+  <img src="assets/badges/cuda-flat.svg" alt="CUDA"/>
+  <img src="assets/badges/hugging-face-flat.svg" alt="Hugging Face"/>
+  <img src="assets/badges/weights-biases-flat.svg" alt="Weights & Biases"/>
+  <img src="assets/badges/typescript-flat.svg" alt="TypeScript"/>
+  <img src="assets/badges/jupyter-flat.svg" alt="Jupyter"/>
 </p>
 
 ---
